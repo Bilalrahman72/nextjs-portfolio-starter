@@ -15,6 +15,14 @@ This portfolio is built with **Next.js** and a library called [Nextra](https://n
 1. Update the meta tags in `pages/_document.js`.
 1. Update the posts inside `pages/posts/*.md` with your own content.
 
+## Proposal generator
+
+This starter includes a `/proposal-generator` page: paste in a job posting or client brief and it drafts a tailored pitch using the Claude API, based on your info in `data/profile.js`.
+
+1. Edit `data/profile.js` with your own name, skills, and projects.
+1. Copy `.env.local.example` to `.env.local` and add an `ANTHROPIC_API_KEY` from the [Anthropic Console](https://console.anthropic.com/settings/keys).
+1. Run the dev server and visit `/proposal-generator`.
+
 ## Deploy your own
 
 Deploy the example using [Vercel](https://vercel.com?utm_source=github&utm_medium=readme&utm_campaign=next-example):
